@@ -70,14 +70,14 @@ so it never depends on a developer machine.
 <!-- ts-audit:start -->
 ## TypeScript audit
 
-📅 **Status as of 2026-11-28 12:30 UTC** · commit `8c4190bfcc5da626e39a84496025a6594879af5d` · 📄 [full report](audits/daily-audits/ts-audit-2026-11-28T12-30-12.md)
+📅 **Status as of 2026-11-29 12:43 UTC** · commit `062475f549b3991bbd8b434ef9f38f4ffe09a789` · 📄 [full report](audits/daily-audits/ts-audit-2026-11-29T12-43-59.md)
 
 ### Summary
 
 | Scope | Errors | Warnings | Files scanned | Files with findings | Rules triggered |
 |---|---|---|---|---|---|
-| Functional code | 119 | 62 | 18 | 14 | 30 |
-| Tests | 618 | 232 | 24 | 23 | 39 |
+| Functional code | 122 | 64 | 18 | 14 | 30 |
+| Tests | 640 | 232 | 24 | 23 | 42 |
 
 ### Totals per rule
 
@@ -85,26 +85,26 @@ so it never depends on a developer machine.
 |---|---|---|
 | `security/detect-non-literal-fs-filename` | 41 | 199 |
 | `@typescript-eslint/no-confusing-void-expression` | 40 | 16 |
-| `security/detect-object-injection` | 14 | 27 |
+| `security/detect-object-injection` | 16 | 27 |
 | `@typescript-eslint/require-await` | 11 | 4 |
 | `sonarjs/cognitive-complexity` | 10 | 0 |
-| `@typescript-eslint/no-unnecessary-condition` | 6 | 26 |
-| `@typescript-eslint/no-unused-vars` | 6 | 18 |
+| `@typescript-eslint/no-unnecessary-condition` | 7 | 26 |
+| `@typescript-eslint/no-unused-vars` | 7 | 18 |
 | `sonarjs/no-dead-store` | 5 | 6 |
 | `regexp/no-unused-capturing-group` | 5 | 0 |
 | `sonarjs/super-linear-regex` | 4 | 3 |
 | `@typescript-eslint/no-base-to-string` | 4 | 2 |
 | `regexp/prefer-w` | 4 | 0 |
 | `security/detect-possible-timing-attacks` | 4 | 0 |
-| `sonarjs/no-alphabetical-sort` | 3 | 19 |
+| `sonarjs/no-alphabetical-sort` | 3 | 20 |
 | `sonarjs/no-unused-vars` | 3 | 6 |
 | `security/detect-unsafe-regex` | 3 | 1 |
+| `sonarjs/unused-import` | 2 | 7 |
 | `@typescript-eslint/no-unnecessary-type-conversion` | 2 | 2 |
 | `sonarjs/different-types-comparison` | 2 | 2 |
 | `sonarjs/no-nested-conditional` | 2 | 0 |
 | `sonarjs/use-type-alias` | 2 | 0 |
-| `@typescript-eslint/no-unnecessary-type-assertion` | 1 | 92 |
-| `sonarjs/unused-import` | 1 | 7 |
+| `@typescript-eslint/no-unnecessary-type-assertion` | 1 | 93 |
 | `regexp/no-dupe-characters-character-class` | 1 | 0 |
 | `regexp/use-ignore-case` | 1 | 0 |
 | `sonarjs/duplicates-in-character-class` | 1 | 0 |
@@ -113,22 +113,25 @@ so it never depends on a developer machine.
 | `sonarjs/no-all-duplicated-branches` | 1 | 0 |
 | `sonarjs/no-redundant-jump` | 1 | 0 |
 | `sonarjs/regex-complexity` | 1 | 0 |
-| `@typescript-eslint/no-floating-promises` | 0 | 281 |
+| `@typescript-eslint/no-floating-promises` | 0 | 295 |
 | `@typescript-eslint/restrict-template-expressions` | 0 | 41 |
 | `sonarjs/no-clear-text-protocols` | 0 | 23 |
+| `@typescript-eslint/no-non-null-assertion` | 0 | 13 |
 | `sonarjs/no-incomplete-assertions` | 0 | 13 |
-| `@typescript-eslint/no-non-null-assertion` | 0 | 12 |
 | `@typescript-eslint/await-thenable` | 0 | 10 |
 | `@typescript-eslint/no-dynamic-delete` | 0 | 6 |
 | `sonarjs/publicly-writable-directories` | 0 | 6 |
 | `security/detect-non-literal-regexp` | 0 | 5 |
 | `sonarjs/constructor-for-side-effects` | 0 | 5 |
-| `@typescript-eslint/only-throw-error` | 0 | 3 |
+| `@typescript-eslint/only-throw-error` | 0 | 4 |
 | `sonarjs/assertions-in-tests` | 0 | 3 |
+| `no-control-regex` | 0 | 2 |
 | `sonarjs/no-trivial-assertions` | 0 | 2 |
 | `@typescript-eslint/no-meaningless-void-operator` | 0 | 1 |
+| `@typescript-eslint/no-unnecessary-template-expression` | 0 | 1 |
 | `regexp/no-super-linear-backtracking` | 0 | 1 |
 | `regexp/optimal-quantifier-concatenation` | 0 | 1 |
+| `sonarjs/no-collection-size-mischeck` | 0 | 1 |
 | `sonarjs/no-duplicate-test-title` | 0 | 1 |
 | `sonarjs/no-nested-functions` | 0 | 1 |
 | `sonarjs/no-nested-template-literals` | 0 | 1 |
