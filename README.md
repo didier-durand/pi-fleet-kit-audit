@@ -70,41 +70,44 @@ so it never depends on a developer machine.
 <!-- ts-audit:start -->
 ## TypeScript audit
 
-📅 **Status as of 2026-11-29 12:43 UTC** · commit `062475f549b3991bbd8b434ef9f38f4ffe09a789` · 📄 [full report](audits/daily-audits/ts-audit-2026-11-29T12-43-59.md)
+📅 **Status as of 2026-11-30 14:40 UTC** · commit `2e8b88c93789a2bedd4ce4d0a08bda50cf41438f` · 📄 [full report](audits/daily-audits/ts-audit-2026-11-30T14-40-02.md)
 
 ### Summary
 
 | Scope | Errors | Warnings | Files scanned | Files with findings | Rules triggered |
 |---|---|---|---|---|---|
-| Functional code | 122 | 64 | 18 | 14 | 30 |
-| Tests | 640 | 232 | 24 | 23 | 42 |
+| Functional code | 141 | 67 | 18 | 14 | 33 |
+| Tests | 702 | 257 | 24 | 23 | 47 |
 
 ### Totals per rule
 
 | Rule | Functional code | Tests |
 |---|---|---|
-| `security/detect-non-literal-fs-filename` | 41 | 199 |
-| `@typescript-eslint/no-confusing-void-expression` | 40 | 16 |
-| `security/detect-object-injection` | 16 | 27 |
-| `@typescript-eslint/require-await` | 11 | 4 |
-| `sonarjs/cognitive-complexity` | 10 | 0 |
+| `security/detect-non-literal-fs-filename` | 43 | 219 |
+| `@typescript-eslint/no-confusing-void-expression` | 42 | 16 |
+| `security/detect-object-injection` | 16 | 32 |
+| `@typescript-eslint/require-await` | 13 | 4 |
+| `sonarjs/cognitive-complexity` | 13 | 0 |
 | `@typescript-eslint/no-unnecessary-condition` | 7 | 26 |
-| `@typescript-eslint/no-unused-vars` | 7 | 18 |
-| `sonarjs/no-dead-store` | 5 | 6 |
-| `regexp/no-unused-capturing-group` | 5 | 0 |
+| `@typescript-eslint/no-unused-vars` | 7 | 20 |
+| `regexp/no-unused-capturing-group` | 7 | 1 |
+| `@typescript-eslint/no-base-to-string` | 6 | 2 |
+| `sonarjs/no-dead-store` | 5 | 8 |
 | `sonarjs/super-linear-regex` | 4 | 3 |
-| `@typescript-eslint/no-base-to-string` | 4 | 2 |
+| `security/detect-unsafe-regex` | 4 | 1 |
+| `@typescript-eslint/restrict-plus-operands` | 4 | 0 |
 | `regexp/prefer-w` | 4 | 0 |
 | `security/detect-possible-timing-attacks` | 4 | 0 |
 | `sonarjs/no-alphabetical-sort` | 3 | 20 |
-| `sonarjs/no-unused-vars` | 3 | 6 |
-| `security/detect-unsafe-regex` | 3 | 1 |
+| `sonarjs/no-unused-vars` | 3 | 8 |
+| `sonarjs/no-nested-conditional` | 3 | 0 |
+| `@typescript-eslint/no-unnecessary-type-assertion` | 2 | 117 |
 | `sonarjs/unused-import` | 2 | 7 |
 | `@typescript-eslint/no-unnecessary-type-conversion` | 2 | 2 |
 | `sonarjs/different-types-comparison` | 2 | 2 |
-| `sonarjs/no-nested-conditional` | 2 | 0 |
 | `sonarjs/use-type-alias` | 2 | 0 |
-| `@typescript-eslint/no-unnecessary-type-assertion` | 1 | 93 |
+| `@typescript-eslint/no-non-null-assertion` | 1 | 13 |
+| `@typescript-eslint/no-redundant-type-constituents` | 1 | 0 |
 | `regexp/no-dupe-characters-character-class` | 1 | 0 |
 | `regexp/use-ignore-case` | 1 | 0 |
 | `sonarjs/duplicates-in-character-class` | 1 | 0 |
@@ -113,10 +116,9 @@ so it never depends on a developer machine.
 | `sonarjs/no-all-duplicated-branches` | 1 | 0 |
 | `sonarjs/no-redundant-jump` | 1 | 0 |
 | `sonarjs/regex-complexity` | 1 | 0 |
-| `@typescript-eslint/no-floating-promises` | 0 | 295 |
-| `@typescript-eslint/restrict-template-expressions` | 0 | 41 |
+| `@typescript-eslint/no-floating-promises` | 0 | 315 |
+| `@typescript-eslint/restrict-template-expressions` | 0 | 47 |
 | `sonarjs/no-clear-text-protocols` | 0 | 23 |
-| `@typescript-eslint/no-non-null-assertion` | 0 | 13 |
 | `sonarjs/no-incomplete-assertions` | 0 | 13 |
 | `@typescript-eslint/await-thenable` | 0 | 10 |
 | `@typescript-eslint/no-dynamic-delete` | 0 | 6 |
@@ -126,9 +128,12 @@ so it never depends on a developer machine.
 | `@typescript-eslint/only-throw-error` | 0 | 4 |
 | `sonarjs/assertions-in-tests` | 0 | 3 |
 | `no-control-regex` | 0 | 2 |
+| `sonarjs/file-permissions` | 0 | 2 |
 | `sonarjs/no-trivial-assertions` | 0 | 2 |
 | `@typescript-eslint/no-meaningless-void-operator` | 0 | 1 |
 | `@typescript-eslint/no-unnecessary-template-expression` | 0 | 1 |
+| `no-regex-spaces` | 0 | 1 |
+| `prefer-regex-literals` | 0 | 1 |
 | `regexp/no-super-linear-backtracking` | 0 | 1 |
 | `regexp/optimal-quantifier-concatenation` | 0 | 1 |
 | `sonarjs/no-collection-size-mischeck` | 0 | 1 |
@@ -136,6 +141,7 @@ so it never depends on a developer machine.
 | `sonarjs/no-nested-functions` | 0 | 1 |
 | `sonarjs/no-nested-template-literals` | 0 | 1 |
 | `sonarjs/no-os-command-from-path` | 0 | 1 |
+| `sonarjs/no-regex-spaces` | 0 | 1 |
 | `sonarjs/no-unused-collection` | 0 | 1 |
 | `sonarjs/pseudo-random` | 0 | 1 |
 | `sonarjs/void-use` | 0 | 1 |
