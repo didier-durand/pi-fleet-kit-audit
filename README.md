@@ -70,13 +70,13 @@ so it never depends on a developer machine.
 <!-- ts-audit:start -->
 ## TypeScript audit
 
-📅 **Status as of 2026-11-30 14:40 UTC** · commit `2e8b88c93789a2bedd4ce4d0a08bda50cf41438f` · 📄 [full report](audits/daily-audits/ts-audit-2026-11-30T14-40-02.md)
+📅 **Status as of 2026-12-01 22:00 UTC** · commit `70cf80a07a597714804212410c0b10c540d1eafb` · 📄 [full report](audits/daily-audits/ts-audit-2026-12-01T22-00-52.md)
 
 ### Summary
 
 | Scope | Errors | Warnings | Files scanned | Files with findings | Rules triggered |
 |---|---|---|---|---|---|
-| Functional code | 141 | 67 | 18 | 14 | 33 |
+| Functional code | 143 | 67 | 18 | 14 | 34 |
 | Tests | 702 | 257 | 24 | 23 | 47 |
 
 ### Totals per rule
@@ -98,15 +98,16 @@ so it never depends on a developer machine.
 | `@typescript-eslint/restrict-plus-operands` | 4 | 0 |
 | `regexp/prefer-w` | 4 | 0 |
 | `security/detect-possible-timing-attacks` | 4 | 0 |
+| `sonarjs/no-nested-conditional` | 4 | 0 |
 | `sonarjs/no-alphabetical-sort` | 3 | 20 |
 | `sonarjs/no-unused-vars` | 3 | 8 |
-| `sonarjs/no-nested-conditional` | 3 | 0 |
 | `@typescript-eslint/no-unnecessary-type-assertion` | 2 | 117 |
 | `sonarjs/unused-import` | 2 | 7 |
 | `@typescript-eslint/no-unnecessary-type-conversion` | 2 | 2 |
 | `sonarjs/different-types-comparison` | 2 | 2 |
 | `sonarjs/use-type-alias` | 2 | 0 |
 | `@typescript-eslint/no-non-null-assertion` | 1 | 13 |
+| `sonarjs/no-nested-template-literals` | 1 | 1 |
 | `@typescript-eslint/no-redundant-type-constituents` | 1 | 0 |
 | `regexp/no-dupe-characters-character-class` | 1 | 0 |
 | `regexp/use-ignore-case` | 1 | 0 |
@@ -139,7 +140,6 @@ so it never depends on a developer machine.
 | `sonarjs/no-collection-size-mischeck` | 0 | 1 |
 | `sonarjs/no-duplicate-test-title` | 0 | 1 |
 | `sonarjs/no-nested-functions` | 0 | 1 |
-| `sonarjs/no-nested-template-literals` | 0 | 1 |
 | `sonarjs/no-os-command-from-path` | 0 | 1 |
 | `sonarjs/no-regex-spaces` | 0 | 1 |
 | `sonarjs/no-unused-collection` | 0 | 1 |
