@@ -70,7 +70,7 @@ so it never depends on a developer machine.
 <!-- ts-audit:start -->
 ## TypeScript audit
 
-📅 **Status as of 2026-12-04 04:53 UTC** · commit `db508ee3fd8256f8f9dcdec3de4a92c660b723e5` · 📄 [full report](audits/daily-audits/ts-audit-2026-12-04T04-53-06.md)
+📅 **Status as of 2026-12-05 12:44 UTC** · commit `f34f8bb6f6da1139da33965404c2590ee465554a` · 📄 [full report](audits/daily-audits/ts-audit-2026-12-05T12-44-23.md)
 
 ### Summary
 
