@@ -70,29 +70,29 @@ so it never depends on a developer machine.
 <!-- ts-audit:start -->
 ## TypeScript audit
 
-📅 **Status as of 2026-12-12 19:02 UTC** · commit `e7b60d748e41c4572af0bb4474e6768bdacc1b59` · 📄 [full report](audits/daily-audits/ts-audit-2026-12-12T19-02-31.md)
+📅 **Status as of 2026-12-13 18:35 UTC** · commit `4971f3a886c92332e7ba27ca00933c706c390a91` · 📄 [full report](audits/daily-audits/ts-audit-2026-12-13T18-35-23.md)
 
 ### Summary
 
 | Scope | Errors | Warnings | Files scanned | Files with findings | Rules triggered |
 |---|---|---|---|---|---|
-| Functional code | 150 | 77 | 19 | 15 | 35 |
-| Tests | 723 | 272 | 25 | 24 | 48 |
+| Functional code | 153 | 77 | 19 | 15 | 35 |
+| Tests | 726 | 275 | 25 | 24 | 48 |
 
 ### Totals per rule
 
 | Rule | Functional code | Tests |
 |---|---|---|
-| `security/detect-non-literal-fs-filename` | 53 | 234 |
+| `security/detect-non-literal-fs-filename` | 53 | 237 |
 | `@typescript-eslint/no-confusing-void-expression` | 42 | 16 |
 | `security/detect-object-injection` | 16 | 32 |
 | `@typescript-eslint/require-await` | 14 | 4 |
 | `sonarjs/cognitive-complexity` | 14 | 0 |
-| `@typescript-eslint/no-unused-vars` | 8 | 23 |
+| `@typescript-eslint/no-unused-vars` | 9 | 23 |
 | `@typescript-eslint/no-unnecessary-condition` | 7 | 26 |
+| `sonarjs/no-dead-store` | 7 | 8 |
 | `regexp/no-unused-capturing-group` | 7 | 1 |
 | `@typescript-eslint/no-base-to-string` | 6 | 2 |
-| `sonarjs/no-dead-store` | 5 | 8 |
 | `sonarjs/no-alphabetical-sort` | 4 | 20 |
 | `sonarjs/super-linear-regex` | 4 | 3 |
 | `@typescript-eslint/restrict-plus-operands` | 4 | 1 |
@@ -118,8 +118,8 @@ so it never depends on a developer machine.
 | `sonarjs/no-misleading-array-reverse` | 1 | 0 |
 | `sonarjs/no-redundant-jump` | 1 | 0 |
 | `sonarjs/regex-complexity` | 1 | 0 |
-| `@typescript-eslint/no-floating-promises` | 0 | 327 |
-| `@typescript-eslint/restrict-template-expressions` | 0 | 47 |
+| `@typescript-eslint/no-floating-promises` | 0 | 328 |
+| `@typescript-eslint/restrict-template-expressions` | 0 | 49 |
 | `sonarjs/no-clear-text-protocols` | 0 | 23 |
 | `sonarjs/no-incomplete-assertions` | 0 | 13 |
 | `@typescript-eslint/await-thenable` | 0 | 10 |
