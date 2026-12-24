@@ -70,29 +70,32 @@ so it never depends on a developer machine.
 <!-- ts-audit:start -->
 ## TypeScript audit
 
-📅 **Status as of 2026-12-23 11:00 UTC** · commit `99a9cd0463950731131ef1a47d37aef0fb54255a` · 📄 [full report](audits/daily-audits/ts-audit-2026-12-23T11-00-34.md)
+📅 **Status as of 2026-12-24 11:00 UTC** · commit `918f375f9c5fa0b19dae69efdb744134c60f6d51` · 📄 [full report](audits/daily-audits/ts-audit-2026-12-24T11-00-25.md)
 
 ### Summary
 
 | Scope | Errors | Warnings | Files scanned | Files with findings | Rules triggered |
 |---|---|---|---|---|---|
-| Functional code | 162 | 78 | 19 | 15 | 39 |
-| Tests | 731 | 280 | 25 | 24 | 48 |
+| Functional code | 196 | 102 | 23 | 19 | 42 |
+| Tests | 803 | 304 | 28 | 27 | 48 |
 
 ### Totals per rule
 
 | Rule | Functional code | Tests |
 |---|---|---|
-| `security/detect-non-literal-fs-filename` | 53 | 242 |
+| `security/detect-non-literal-fs-filename` | 72 | 262 |
 | `@typescript-eslint/no-confusing-void-expression` | 43 | 16 |
-| `security/detect-object-injection` | 16 | 32 |
-| `@typescript-eslint/require-await` | 14 | 4 |
-| `sonarjs/cognitive-complexity` | 14 | 0 |
-| `@typescript-eslint/no-unused-vars` | 9 | 23 |
-| `@typescript-eslint/no-unnecessary-condition` | 7 | 26 |
+| `security/detect-object-injection` | 20 | 36 |
+| `sonarjs/cognitive-complexity` | 17 | 0 |
+| `@typescript-eslint/require-await` | 16 | 5 |
+| `@typescript-eslint/no-explicit-any` | 12 | 0 |
+| `@typescript-eslint/no-unnecessary-condition` | 11 | 29 |
+| `@typescript-eslint/no-unused-vars` | 9 | 24 |
+| `@typescript-eslint/no-base-to-string` | 8 | 3 |
 | `sonarjs/no-dead-store` | 7 | 8 |
+| `@typescript-eslint/no-unnecessary-type-conversion` | 7 | 2 |
 | `regexp/no-unused-capturing-group` | 7 | 1 |
-| `@typescript-eslint/no-base-to-string` | 6 | 2 |
+| `sonarjs/no-nested-conditional` | 6 | 0 |
 | `security/detect-unsafe-regex` | 5 | 1 |
 | `sonarjs/no-alphabetical-sort` | 4 | 20 |
 | `sonarjs/super-linear-regex` | 4 | 3 |
@@ -100,40 +103,39 @@ so it never depends on a developer machine.
 | `sonarjs/no-nested-template-literals` | 4 | 1 |
 | `regexp/prefer-w` | 4 | 0 |
 | `security/detect-possible-timing-attacks` | 4 | 0 |
-| `sonarjs/no-nested-conditional` | 4 | 0 |
 | `sonarjs/no-unused-vars` | 3 | 8 |
-| `@typescript-eslint/no-unnecessary-type-assertion` | 2 | 117 |
+| `@typescript-eslint/no-unnecessary-type-assertion` | 2 | 118 |
 | `sonarjs/unused-import` | 2 | 9 |
-| `@typescript-eslint/no-unnecessary-type-conversion` | 2 | 2 |
 | `sonarjs/different-types-comparison` | 2 | 2 |
+| `@typescript-eslint/no-redundant-type-constituents` | 2 | 0 |
 | `regexp/prefer-d` | 2 | 0 |
 | `sonarjs/concise-regex` | 2 | 0 |
 | `sonarjs/function-return-type` | 2 | 0 |
+| `sonarjs/no-misleading-array-reverse` | 2 | 0 |
+| `sonarjs/no-redundant-optional` | 2 | 0 |
 | `sonarjs/use-type-alias` | 2 | 0 |
-| `@typescript-eslint/no-non-null-assertion` | 1 | 16 |
+| `@typescript-eslint/no-non-null-assertion` | 1 | 18 |
+| `security/detect-non-literal-regexp` | 1 | 5 |
 | `@typescript-eslint/no-unnecessary-template-expression` | 1 | 1 |
-| `@typescript-eslint/no-redundant-type-constituents` | 1 | 0 |
 | `regexp/no-dupe-characters-character-class` | 1 | 0 |
 | `regexp/use-ignore-case` | 1 | 0 |
 | `sonarjs/duplicates-in-character-class` | 1 | 0 |
 | `sonarjs/max-switch-cases` | 1 | 0 |
 | `sonarjs/no-all-duplicated-branches` | 1 | 0 |
-| `sonarjs/no-misleading-array-reverse` | 1 | 0 |
 | `sonarjs/no-redundant-jump` | 1 | 0 |
 | `sonarjs/prefer-regexp-exec` | 1 | 0 |
 | `sonarjs/regex-complexity` | 1 | 0 |
-| `@typescript-eslint/no-floating-promises` | 0 | 330 |
+| `@typescript-eslint/no-floating-promises` | 0 | 392 |
 | `@typescript-eslint/restrict-template-expressions` | 0 | 52 |
 | `sonarjs/no-clear-text-protocols` | 0 | 23 |
 | `sonarjs/no-incomplete-assertions` | 0 | 13 |
 | `@typescript-eslint/await-thenable` | 0 | 10 |
 | `@typescript-eslint/no-dynamic-delete` | 0 | 6 |
 | `sonarjs/publicly-writable-directories` | 0 | 6 |
-| `security/detect-non-literal-regexp` | 0 | 5 |
 | `sonarjs/constructor-for-side-effects` | 0 | 5 |
 | `@typescript-eslint/only-throw-error` | 0 | 4 |
-| `sonarjs/assertions-in-tests` | 0 | 3 |
-| `no-control-regex` | 0 | 2 |
+| `no-control-regex` | 0 | 4 |
+| `sonarjs/assertions-in-tests` | 0 | 2 |
 | `sonarjs/file-permissions` | 0 | 2 |
 | `sonarjs/no-trivial-assertions` | 0 | 2 |
 | `@typescript-eslint/no-meaningless-void-operator` | 0 | 1 |
