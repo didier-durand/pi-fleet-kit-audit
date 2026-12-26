@@ -70,36 +70,36 @@ so it never depends on a developer machine.
 <!-- ts-audit:start -->
 ## TypeScript audit
 
-📅 **Status as of 2026-12-25 11:11 UTC** · commit `af304f6178ecce46e66b24f2ad4d0a1e49da53b1` · 📄 [full report](audits/daily-audits/ts-audit-2026-12-25T11-11-46.md)
+📅 **Status as of 2026-12-26 10:41 UTC** · commit `def089ead700a71dc05940df8454708d1d046580` · 📄 [full report](audits/daily-audits/ts-audit-2026-12-26T10-41-32.md)
 
 ### Summary
 
 | Scope | Errors | Warnings | Files scanned | Files with findings | Rules triggered |
 |---|---|---|---|---|---|
-| Functional code | 202 | 102 | 23 | 19 | 42 |
-| Tests | 824 | 317 | 28 | 27 | 48 |
+| Functional code | 217 | 105 | 23 | 19 | 42 |
+| Tests | 847 | 325 | 28 | 27 | 48 |
 
 ### Totals per rule
 
 | Rule | Functional code | Tests |
 |---|---|---|
-| `security/detect-non-literal-fs-filename` | 72 | 275 |
+| `security/detect-non-literal-fs-filename` | 75 | 283 |
 | `@typescript-eslint/no-confusing-void-expression` | 43 | 16 |
+| `sonarjs/cognitive-complexity` | 21 | 0 |
 | `security/detect-object-injection` | 20 | 36 |
-| `sonarjs/cognitive-complexity` | 18 | 0 |
-| `@typescript-eslint/require-await` | 16 | 5 |
+| `@typescript-eslint/no-unnecessary-condition` | 17 | 35 |
+| `@typescript-eslint/require-await` | 17 | 5 |
 | `@typescript-eslint/no-explicit-any` | 12 | 0 |
-| `@typescript-eslint/no-unnecessary-condition` | 10 | 32 |
-| `@typescript-eslint/no-unused-vars` | 10 | 26 |
+| `@typescript-eslint/no-unused-vars` | 11 | 31 |
+| `@typescript-eslint/no-unnecessary-type-conversion` | 9 | 2 |
 | `@typescript-eslint/no-base-to-string` | 8 | 3 |
-| `@typescript-eslint/no-unnecessary-type-conversion` | 8 | 2 |
 | `sonarjs/no-dead-store` | 7 | 8 |
 | `regexp/no-unused-capturing-group` | 7 | 1 |
 | `sonarjs/no-nested-conditional` | 7 | 0 |
+| `@typescript-eslint/no-unnecessary-type-assertion` | 5 | 118 |
+| `sonarjs/no-alphabetical-sort` | 5 | 20 |
 | `security/detect-unsafe-regex` | 5 | 1 |
 | `sonarjs/no-nested-template-literals` | 5 | 1 |
-| `@typescript-eslint/no-unnecessary-type-assertion` | 4 | 118 |
-| `sonarjs/no-alphabetical-sort` | 4 | 20 |
 | `sonarjs/super-linear-regex` | 4 | 3 |
 | `@typescript-eslint/restrict-plus-operands` | 4 | 1 |
 | `regexp/prefer-w` | 4 | 0 |
@@ -125,8 +125,8 @@ so it never depends on a developer machine.
 | `sonarjs/no-redundant-jump` | 1 | 0 |
 | `sonarjs/prefer-regexp-exec` | 1 | 0 |
 | `sonarjs/regex-complexity` | 1 | 0 |
-| `@typescript-eslint/no-floating-promises` | 0 | 405 |
-| `@typescript-eslint/restrict-template-expressions` | 0 | 55 |
+| `@typescript-eslint/no-floating-promises` | 0 | 414 |
+| `@typescript-eslint/restrict-template-expressions` | 0 | 61 |
 | `sonarjs/no-clear-text-protocols` | 0 | 23 |
 | `sonarjs/no-incomplete-assertions` | 0 | 13 |
 | `@typescript-eslint/await-thenable` | 0 | 10 |
