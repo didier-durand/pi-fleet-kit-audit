@@ -70,22 +70,22 @@ so it never depends on a developer machine.
 <!-- ts-audit:start -->
 ## TypeScript audit
 
-📅 **Status as of 2026-12-30 11:23 UTC** · commit `d23796194d9d8f80b99fafd86cd9c9b055eff167` · 📄 [full report](audits/daily-audits/ts-audit-2026-12-30T11-23-53.md)
+📅 **Status as of 2026-12-31 11:42 UTC** · commit `49e9597ca25f64f7cb5a90fcf03893a2f67c5047` · 📄 [full report](audits/daily-audits/ts-audit-2026-12-31T11-42-08.md)
 
 ### Summary
 
 | Scope | Errors | Warnings | Files scanned | Files with findings | Rules triggered |
 |---|---|---|---|---|---|
-| Functional code | 243 | 106 | 23 | 19 | 45 |
-| Tests | 952 | 362 | 29 | 28 | 50 |
+| Functional code | 244 | 106 | 23 | 19 | 45 |
+| Tests | 958 | 374 | 29 | 28 | 50 |
 
 ### Totals per rule
 
 | Rule | Functional code | Tests |
 |---|---|---|
-| `security/detect-non-literal-fs-filename` | 76 | 315 |
+| `security/detect-non-literal-fs-filename` | 76 | 327 |
 | `@typescript-eslint/no-confusing-void-expression` | 45 | 16 |
-| `sonarjs/cognitive-complexity` | 24 | 0 |
+| `sonarjs/cognitive-complexity` | 25 | 0 |
 | `security/detect-object-injection` | 20 | 41 |
 | `@typescript-eslint/no-unnecessary-condition` | 18 | 36 |
 | `@typescript-eslint/no-explicit-any` | 18 | 19 |
@@ -128,13 +128,13 @@ so it never depends on a developer machine.
 | `sonarjs/no-redundant-jump` | 1 | 0 |
 | `sonarjs/prefer-regexp-exec` | 1 | 0 |
 | `sonarjs/regex-complexity` | 1 | 0 |
-| `@typescript-eslint/no-floating-promises` | 0 | 454 |
+| `@typescript-eslint/no-floating-promises` | 0 | 458 |
 | `@typescript-eslint/restrict-template-expressions` | 0 | 71 |
 | `sonarjs/no-clear-text-protocols` | 0 | 23 |
 | `sonarjs/no-incomplete-assertions` | 0 | 13 |
 | `@typescript-eslint/await-thenable` | 0 | 10 |
+| `sonarjs/no-os-command-from-path` | 0 | 8 |
 | `@typescript-eslint/no-dynamic-delete` | 0 | 6 |
-| `sonarjs/no-os-command-from-path` | 0 | 6 |
 | `sonarjs/publicly-writable-directories` | 0 | 6 |
 | `sonarjs/constructor-for-side-effects` | 0 | 5 |
 | `@typescript-eslint/only-throw-error` | 0 | 4 |
